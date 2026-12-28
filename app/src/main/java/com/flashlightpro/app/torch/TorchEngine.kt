@@ -216,6 +216,8 @@ class TorchEngine(
     }
 
     private fun handleUnavailable() {
+        // An unavailable torch is dark. Recording that also cancels any pending "it is on" sync.
+        hardwareOn.value = false
         val current = _state.value
         if (current.isOn && current.mode != LightMode.SCREEN) {
             _state.update { it.copy(isOn = false, error = TorchError.CAMERA_IN_USE) }

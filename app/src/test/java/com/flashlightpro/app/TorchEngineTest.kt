@@ -217,11 +217,18 @@ class TorchEngineTest {
         val (engine, torch) = engine()
         engine.turnOn()
         runCurrent()
+        // While another app holds the camera, every torch call fails.
+        torch.failure = TorchError.CAMERA_IN_USE
         torch.listener.onTorchUnavailable()
-        runCurrent()
+        advanceTimeBy(1_000)
 
         assertFalse(engine.state.value.isOn)
         assertEquals(TorchError.CAMERA_IN_USE, engine.state.value.error)
+
+        // The error clears once the system reports the torch as usable again.
+        torch.failure = null
+        torch.listener.onTorchChanged(false)
+        assertNull(engine.state.value.error)
     }
 
     @Test

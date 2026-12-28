@@ -34,8 +34,8 @@ import com.flashlightpro.app.torch.LightMode
 
 private data class ModeItem(
     val mode: LightMode,
-    @StringRes val label: Int,
-    @DrawableRes val icon: Int,
+    @param:StringRes val label: Int,
+    @param:DrawableRes val icon: Int,
 )
 
 private val modes = listOf(
