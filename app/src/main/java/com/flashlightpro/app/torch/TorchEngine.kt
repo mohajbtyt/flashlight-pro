@@ -6,6 +6,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.update
@@ -69,7 +70,13 @@ class TorchEngine(
     init {
         if (hardware.hasFlash) {
             scope.launch { command.filterNotNull().collectLatest(::execute) }
-            scope.launch { hardwareOn.drop(1).collectLatest(::syncWithHardware) }
+            // A new command restarts the settle period, so that a late callback for an
+            // earlier command can never override a newer one.
+            scope.launch {
+                combine(hardwareOn, command) { enabled, _ -> enabled }
+                    .drop(1)
+                    .collectLatest(::syncWithHardware)
+            }
             hardware.observe(
                 object : TorchHardware.Listener {
                     override fun onTorchChanged(enabled: Boolean) {
@@ -230,7 +237,7 @@ class TorchEngine(
         const val MIN_STROBE_HZ = 1
         const val MAX_STROBE_HZ = 15
         const val DEFAULT_STROBE_HZ = 5
-        const val SETTLE_MILLIS = 400L
+        const val SETTLE_MILLIS = 1_000L
         private const val MIN_PAUSE_MILLIS = 10L
     }
 }

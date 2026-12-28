@@ -68,7 +68,7 @@ fun PowerButton(
                     Brush.radialGradient(
                         0.55f to brand.accentStart.copy(alpha = 0.55f * glow),
                         0.75f to brand.accentEnd.copy(alpha = 0.25f * glow),
-                        1f to Color.Transparent,
+                        1f to brand.accentEnd.copy(alpha = 0f),
                         center = center,
                         radius = radius,
                     ),

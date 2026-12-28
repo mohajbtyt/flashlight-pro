@@ -48,7 +48,21 @@ class TorchEngineTest {
         fun change(on: Boolean) {
             if (on == lit) return
             lit = on
-            if (::listener.isInitialized) listener.onTorchChanged(on)
+            val delayed = held
+            if (delayed != null) delayed += on else if (::listener.isInitialized) listener.onTorchChanged(on)
+        }
+
+        private var held: MutableList<Boolean>? = null
+
+        /** Simulates a busy main thread delivering callbacks late. */
+        fun holdCallbacks() {
+            held = mutableListOf()
+        }
+
+        fun releaseCallbacks() {
+            val delayed = held.orEmpty()
+            held = null
+            delayed.forEach(listener::onTorchChanged)
         }
     }
 
@@ -255,6 +269,24 @@ class TorchEngineTest {
         engine.toggle()
         runCurrent()
         assertFalse(torch.lit)
+    }
+
+    @Test
+    fun aLateCallbackDoesNotOverrideANewerTap() = runTest {
+        val (engine, torch) = engine()
+        engine.turnOn()
+        advanceTimeBy(2_000)
+        engine.turnOff()
+        // Turn on again just before the "off" report would be treated as settled.
+        advanceTimeBy(TorchEngine.SETTLE_MILLIS - 1)
+        torch.holdCallbacks()
+        engine.turnOn()
+        advanceTimeBy(500)
+        torch.releaseCallbacks()
+        advanceTimeBy(3_000)
+
+        assertTrue(engine.state.value.isOn)
+        assertTrue(torch.lit)
     }
 
     @Test

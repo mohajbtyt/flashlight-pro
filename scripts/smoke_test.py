@@ -138,6 +138,10 @@ adb("logcat", "-c")
 shell("settings put system accelerometer_rotation 0")
 # Skip Android's one-time "Viewing full screen" bubble, which covers the screen light.
 shell("settings put secure immersive_mode_confirmations confirmed")
+# A cold CI emulator's own launcher and system UI often stall; keep their popups from
+# swallowing taps. Crashes and ANRs of this app are still caught from logcat.
+shell("settings put global hide_error_dialogs 1")
+time.sleep(30)
 
 times = []
 for _ in range(3):
@@ -201,11 +205,16 @@ for mode, status, name in (("SOS", "Sending SOS", "03_sos"), ("Strobe", "Strobin
         switches = len(torch_events()) - before
         check(f"{mode} flashes the torch repeatedly", switches >= 8, f"{switches}+ switches logged")
         shell("input keyevent KEYCODE_HOME")
-        time.sleep(2)
-        events = torch_events()
-        time.sleep(2)
-        check(f"{mode} leaves the torch off in the background",
-              events and "turned off" in events[0] and torch_events()[0] == events[0])
+        left = time.time()
+        # Android delivers onStop once the home screen has settled, which takes a while
+        # on a slow emulator. Wait for the torch to go dark and stay dark.
+        stopped, waited = False, 0.0
+        while not stopped and time.time() - left < 20:
+            events = torch_events()
+            waited = time.time() - left
+            time.sleep(2)
+            stopped = bool(events) and "turned off" in events[0] and torch_events() == events
+        check(f"{mode} leaves the torch off in the background", stopped, f"confirmed after {waited:.0f} s")
         launch()
         top()
         check(f"{mode} stops after leaving the app", visible("Turn light on"))
