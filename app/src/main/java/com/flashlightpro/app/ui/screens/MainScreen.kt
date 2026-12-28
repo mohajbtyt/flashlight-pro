@@ -75,14 +75,17 @@ fun MainScreen(
         if (!torch.hasFlash) Notice(stringResource(R.string.no_flash_title), stringResource(R.string.no_flash_body))
         torch.error?.let { Notice(stringResource(R.string.error_title), errorText(it)) }
         ModeSelector(torch.mode, onModeSelected)
-        ModePanel(
-            torch = torch,
-            settings = settings,
-            onStrengthChange = onStrengthChange,
-            onStrobeHzChange = onStrobeHzChange,
-            onScreenBrightnessChange = onScreenBrightnessChange,
-            onScreenColorChange = onScreenColorChange,
-        )
+        // Flash controls would be dead weight on a device that has no flash.
+        if (enabled) {
+            ModePanel(
+                torch = torch,
+                settings = settings,
+                onStrengthChange = onStrengthChange,
+                onStrobeHzChange = onStrobeHzChange,
+                onScreenBrightnessChange = onScreenBrightnessChange,
+                onScreenColorChange = onScreenColorChange,
+            )
+        }
     }
 
     Column(

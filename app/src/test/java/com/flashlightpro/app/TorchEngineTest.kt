@@ -272,6 +272,8 @@ class TorchEngineTest {
     @Test
     fun withoutAFlashOnlyScreenLightWorks() = runTest {
         val (engine, torch) = engine(hasFlash = false)
+        assertEquals(LightMode.SCREEN, engine.state.value.mode)
+        engine.selectMode(LightMode.TORCH)
         engine.turnOn()
         assertFalse(engine.state.value.isOn)
 

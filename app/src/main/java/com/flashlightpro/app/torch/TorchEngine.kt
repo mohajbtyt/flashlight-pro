@@ -56,7 +56,8 @@ class TorchEngine(
 
     private val _state = MutableStateFlow(
         TorchState(
-            mode = initialMode,
+            // Without a flash, open on the one mode that still works.
+            mode = if (hardware.hasFlash) initialMode else LightMode.SCREEN,
             isOn = false,
             hasFlash = hardware.hasFlash,
             maxStrength = hardware.maxStrength,

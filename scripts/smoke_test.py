@@ -105,6 +105,20 @@ def shot(name):
     (out / f"{name}.png").write_bytes(adb("exec-out", "screencap", "-p", binary=True))
 
 
+def torch_events():
+    """The camera service's own record of torch switches, most recent first."""
+    return [line.strip() for line in shell("dumpsys media.camera").splitlines() if "Torch for camera" in line]
+
+
+def switch_is_on(title):
+    if find(title) is None:
+        return None
+    for node in nodes():
+        if node.get("checkable") == "true" and any(c.get("text") == title for c in node.iter("node")):
+            return node.get("checked") == "true"
+    return None
+
+
 def launch():
     output = shell(f"am start -W -n {ACTIVITY}")
     time.sleep(3)
@@ -122,6 +136,8 @@ installed = adb("install", "-r", apk)
 check("APK installs", "Success" in installed, installed.strip().splitlines()[-1] if installed.strip() else "")
 adb("logcat", "-c")
 shell("settings put system accelerometer_rotation 0")
+# Skip Android's one-time "Viewing full screen" bubble, which covers the screen light.
+shell("settings put secure immersive_mode_confirmations confirmed")
 
 times = []
 for _ in range(3):
@@ -137,11 +153,29 @@ notes.append(f"Memory after start: {int(pss.group(1)) / 1024:.0f} MB total PSS (
 
 has_flash = not any(matches(n, "No camera flash found") for n in nodes())
 notes.append(f"Emulator reports a camera flash: {'yes' if has_flash else 'no'}")
+if not has_flash:
+    check("No-flash device shows a message and opens in Screen mode",
+          visible("Screen brightness"))
+    top()
 
 if has_flash:
     tap("Turn light on")
     check("Torch turns on", visible("Turn light off") and visible("ON"))
-    (out / "camera_torch_on.txt").write_text(shell("dumpsys media.camera"))
+    events = torch_events()
+    check("Camera service reports the torch on", events and "turned on" in events[0], events[0] if events else "no events")
+    slider = find("Flash brightness")
+    sliders = [n for n in nodes() if n.get("content-desc") == "Flash brightness"]
+    if sliders:
+        x1, y1, x2, y2 = map(int, re.findall(r"\d+", sliders[0].get("bounds")))
+        shell(f"input tap {x2 - 4} {(y1 + y2) // 2}")
+        time.sleep(1)
+        levels = [re.fullmatch(r"(\d+) / (\d+)", n.get("text") or "") for n in nodes()]
+        level = next((m for m in levels if m), None)
+        check("Brightness slider reaches the maximum level",
+              level and level[1] == level[2], level[0] if level else "no level shown")
+        check("Torch stays on while brightness changes", visible("Turn light off"))
+    else:
+        notes.append("No adjustable brightness on this device")
     top()
     shot("02_torch_on")
     button = find("Turn light off")
@@ -151,7 +185,8 @@ if has_flash:
         time.sleep(2)
         check("20 rapid taps end in the starting state", visible("Turn light off"))
     tap("Turn light off")
-    check("Torch turns off", visible("OFF"))
+    events = torch_events()
+    check("Torch turns off", visible("OFF") and events and "turned off" in events[0])
     top()
 
 for mode, status, name in (("SOS", "Sending SOS", "03_sos"), ("Strobe", "Strobing at 5 Hz", "04_strobe")):
@@ -159,11 +194,18 @@ for mode, status, name in (("SOS", "Sending SOS", "03_sos"), ("Strobe", "Strobin
     top()
     shot(name)
     if has_flash:
+        before = len(torch_events())
         tap("Turn light on")
         check(f"{mode} starts", visible(status))
         time.sleep(3)
+        switches = len(torch_events()) - before
+        check(f"{mode} flashes the torch repeatedly", switches >= 8, f"{switches}+ switches logged")
         shell("input keyevent KEYCODE_HOME")
         time.sleep(2)
+        events = torch_events()
+        time.sleep(2)
+        check(f"{mode} leaves the torch off in the background",
+              events and "turned off" in events[0] and torch_events()[0] == events[0])
         launch()
         top()
         check(f"{mode} stops after leaving the app", visible("Turn light on"))
@@ -186,6 +228,8 @@ tap("Light")
 top()
 shot("08_settings_light")
 tap("Light on at launch")
+tap("Vibration feedback")
+check("Switches change", switch_is_on("Light on at launch") is True and switch_is_on("Vibration feedback") is False)
 shell("input keyevent KEYCODE_BACK")
 time.sleep(1.5)
 check("Back returns to the main screen", visible("FlashLight Pro"))
@@ -198,11 +242,12 @@ if has_flash:
     check("Light on at launch is remembered and works", visible("Turn light off"))
     tap("Turn light off")
 top()
+shot("11_after_restart")
 tap("Settings")
-node = find("Light on at launch")
-checked = [n for n in nodes() if n.get("checkable") == "true" and n.get("checked") == "true"]
-check("Preferences survive a restart", node is not None and len(checked) >= 1)
+auto, vibration = switch_is_on("Light on at launch"), switch_is_on("Vibration feedback")
+check("Preferences survive a restart", auto is True and vibration is False, f"launch={auto} vibration={vibration}")
 tap("Light on at launch")
+tap("Vibration feedback")
 top()
 tap("Dark")
 shell("input keyevent KEYCODE_BACK")
