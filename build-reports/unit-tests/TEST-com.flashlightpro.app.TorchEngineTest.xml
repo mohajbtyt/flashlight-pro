@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.flashlightpro.app.TorchEngineTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-29T08:57:44.980Z" hostname="runnervmdxvd2" time="0.477">
+  <properties/>
+  <testcase name="switchingOnElsewhereIsReflected" classname="com.flashlightpro.app.TorchEngineTest" time="0.217"/>
+  <testcase name="cameraTakenByAnotherAppTurnsTheLightOff" classname="com.flashlightpro.app.TorchEngineTest" time="0.021"/>
+  <testcase name="withoutAFlashOnlyScreenLightWorks" classname="com.flashlightpro.app.TorchEngineTest" time="0.003"/>
+  <testcase name="strobeFrequencyIsClamped" classname="com.flashlightpro.app.TorchEngineTest" time="0.035"/>
+  <testcase name="strobeRunsAtTheChosenFrequency" classname="com.flashlightpro.app.TorchEngineTest" time="0.019"/>
+  <testcase name="sosFollowsMorseTimingAndRepeats" classname="com.flashlightpro.app.TorchEngineTest" time="0.02"/>
+  <testcase name="toggleTurnsTheFlashOnAndOff" classname="com.flashlightpro.app.TorchEngineTest" time="0.006"/>
+  <testcase name="rapidTogglingSettlesOnTheLastRequest" classname="com.flashlightpro.app.TorchEngineTest" time="0.078"/>
+  <testcase name="changingModeStopsTheStrobe" classname="com.flashlightpro.app.TorchEngineTest" time="0.01"/>
+  <testcase name="aLateCallbackDoesNotOverrideANewerTap" classname="com.flashlightpro.app.TorchEngineTest" time="0.012"/>
+  <testcase name="cameraInUseIsReportedAndLeavesTheLightOff" classname="com.flashlightpro.app.TorchEngineTest" time="0.004"/>
+  <testcase name="failureDuringStrobeStopsIt" classname="com.flashlightpro.app.TorchEngineTest" time="0.007"/>
+  <testcase name="startingTheAppDoesNotTouchTheFlash" classname="com.flashlightpro.app.TorchEngineTest" time="0.003"/>
+  <testcase name="brightnessChangeAppliesWhileLit" classname="com.flashlightpro.app.TorchEngineTest" time="0.006"/>
+  <testcase name="switchingOffElsewhereIsReflected" classname="com.flashlightpro.app.TorchEngineTest" time="0.005"/>
+  <testcase name="leavingTheAppStopsSos" classname="com.flashlightpro.app.TorchEngineTest" time="0.012"/>
+  <testcase name="aSlowColdStartKeepsTheLightOn" classname="com.flashlightpro.app.TorchEngineTest" time="0.011"/>
+  <testcase name="steadyLightFollowsTheBackgroundPreference" classname="com.flashlightpro.app.TorchEngineTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,522 @@
+12-29 09:25:29.440  2634  2634 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:25:29.440  2634  2634 D AndroidRuntime: CheckJNI is OFF
+12-29 09:25:29.460  2634  2634 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-29 09:25:29.461  2634  2634 D AndroidRuntime: Shutting down VM
+12-29 09:25:29.561  2644  2644 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:25:29.562  2644  2644 D AndroidRuntime: CheckJNI is OFF
+12-29 09:25:29.582  2644  2644 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-29 09:25:29.583  2644  2644 D AndroidRuntime: Shutting down VM
+12-29 09:25:29.675  2654  2654 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:25:29.676  2654  2654 D AndroidRuntime: CheckJNI is OFF
+12-29 09:25:29.696  2654  2654 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-29 09:25:29.697  2654  2654 D AndroidRuntime: Shutting down VM
+12-29 09:25:59.553  2759  2759 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:25:59.553  2759  2759 D AndroidRuntime: CheckJNI is OFF
+12-29 09:25:59.574  2759  2759 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-29 09:25:59.575  1607  2042 I ActivityManager: Force stopping com.flashlightpro.app appid=10062 user=0: from pid 2759
+12-29 09:25:59.575  2759  2759 D AndroidRuntime: Shutting down VM
+12-29 09:26:00.670  2770  2770 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:00.671  2770  2770 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:00.691  2770  2770 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-29 09:26:00.699  1607  1734 I ActivityManager: START u0 {flg=0x10000000 cmp=com.flashlightpro.app/.MainActivity} from uid 2000 on display 0
+12-29 09:26:00.711  1607  1935 I ActivityManager: Start proc 2780:com.flashlightpro.app/u0a62 for activity com.flashlightpro.app/.MainActivity
+12-29 09:26:01.279  1607  1635 I ActivityManager: Displayed com.flashlightpro.app/.MainActivity: +579ms
+12-29 09:26:01.280  2770  2770 D AndroidRuntime: Shutting down VM
+12-29 09:26:01.305  1607  1635 I WindowManager: Destroying surface Surface(name=Starting com.flashlightpro.app) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:26:04.371  2800  2800 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:04.372  2800  2800 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:04.392  2800  2800 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-29 09:26:04.393  1607  1734 I ActivityManager: Force stopping com.flashlightpro.app appid=10062 user=0: from pid 2800
+12-29 09:26:04.393  1607  1734 I ActivityManager: Killing 2780:com.flashlightpro.app/u0a62 (adj 0): stop com.flashlightpro.app
+12-29 09:26:04.395  1607  1734 W ActivityManager: Force removing ActivityRecord{8f22eb4 u0 com.flashlightpro.app/.MainActivity t4}: app died, no saved state
+12-29 09:26:04.400  1607  1734 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.AppWindowToken.removeAllWindows:530 com.android.server.wm.AppWindowToken.removeAppFromTaskLocked:326 
+12-29 09:26:04.409  2800  2800 D AndroidRuntime: Shutting down VM
+12-29 09:26:05.499  2812  2812 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:05.500  2812  2812 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:05.519  2812  2812 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-29 09:26:05.521  1607  2200 I ActivityManager: START u0 {flg=0x10000000 cmp=com.flashlightpro.app/.MainActivity} from uid 2000 on display 0
+12-29 09:26:05.534  1607  1734 I ActivityManager: Start proc 2822:com.flashlightpro.app/u0a62 for activity com.flashlightpro.app/.MainActivity
+12-29 09:26:06.070  1607  1635 I ActivityManager: Displayed com.flashlightpro.app/.MainActivity: +547ms
+12-29 09:26:06.071  2812  2812 D AndroidRuntime: Shutting down VM
+12-29 09:26:06.088  1607  1635 I WindowManager: Destroying surface Surface(name=Starting com.flashlightpro.app) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:26:09.163  2841  2841 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:09.164  2841  2841 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:09.183  2841  2841 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-29 09:26:09.184  1607  1935 I ActivityManager: Force stopping com.flashlightpro.app appid=10062 user=0: from pid 2841
+12-29 09:26:09.184  1607  1935 I ActivityManager: Killing 2822:com.flashlightpro.app/u0a62 (adj 0): stop com.flashlightpro.app
+12-29 09:26:09.184  1607  1935 W ActivityManager: Force removing ActivityRecord{5dcd38b u0 com.flashlightpro.app/.MainActivity t5}: app died, no saved state
+12-29 09:26:09.185  1607  1935 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.AppWindowToken.removeAllWindows:530 com.android.server.wm.AppWindowToken.removeAppFromTaskLocked:326 
+12-29 09:26:09.187  2841  2841 D AndroidRuntime: Shutting down VM
+12-29 09:26:10.282  2851  2851 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:10.283  2851  2851 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:10.303  2851  2851 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-29 09:26:10.305  1607  2042 I ActivityManager: START u0 {flg=0x10000000 cmp=com.flashlightpro.app/.MainActivity} from uid 2000 on display 0
+12-29 09:26:10.316  1607  1734 I ActivityManager: Start proc 2861:com.flashlightpro.app/u0a62 for activity com.flashlightpro.app/.MainActivity
+12-29 09:26:10.839  1607  1635 I ActivityManager: Displayed com.flashlightpro.app/.MainActivity: +533ms
+12-29 09:26:10.839  2851  2851 D AndroidRuntime: Shutting down VM
+12-29 09:26:10.871  1607  1635 I WindowManager: Destroying surface Surface(name=Starting com.flashlightpro.app) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:26:13.980  2889  2889 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:13.981  2889  2889 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:14.072  2889  2889 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:15.229  2889  2889 D AndroidRuntime: Shutting down VM
+12-29 09:26:15.367  2909  2909 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:15.368  2909  2909 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:15.391  2909  2909 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:15.751  2861  2919 D ProfileInstaller: Installing profile for com.flashlightpro.app
+12-29 09:26:16.406  2909  2909 D AndroidRuntime: Shutting down VM
+12-29 09:26:16.506  2925  2925 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:16.507  2925  2925 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:16.528  2925  2925 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:17.539  2925  2925 D AndroidRuntime: Shutting down VM
+12-29 09:26:17.640  2937  2937 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:17.641  2937  2937 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:17.661  2937  2937 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:17.662  2937  2937 D AndroidRuntime: Shutting down VM
+12-29 09:26:17.748  2947  2947 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:17.748  2947  2947 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:17.767  2947  2947 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:18.072  2947  2947 D AndroidRuntime: Shutting down VM
+12-29 09:26:18.963  2960  2960 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:18.964  2960  2960 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:18.985  2960  2960 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:20.000  2960  2960 D AndroidRuntime: Shutting down VM
+12-29 09:26:20.099  2972  2972 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:20.100  2972  2972 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:20.120  2972  2972 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:20.122  2972  2972 D AndroidRuntime: Shutting down VM
+12-29 09:26:20.216  2983  2983 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:20.217  2983  2983 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:20.236  2983  2983 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:20.539  2983  2983 D AndroidRuntime: Shutting down VM
+12-29 09:26:21.428  2999  2999 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:21.429  2999  2999 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:21.448  2999  2999 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:21.450  2999  2999 D AndroidRuntime: Shutting down VM
+12-29 09:26:21.537  3009  3009 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:21.537  3009  3009 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:21.557  3009  3009 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:21.872  3009  3009 D AndroidRuntime: Shutting down VM
+12-29 09:26:22.761  3019  3019 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:22.762  3019  3019 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:22.782  3019  3019 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:22.783  3019  3019 D AndroidRuntime: Shutting down VM
+12-29 09:26:22.869  3029  3029 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:22.870  3029  3029 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:22.889  3029  3029 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:23.205  3029  3029 D AndroidRuntime: Shutting down VM
+12-29 09:26:24.097  3042  3042 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:24.098  3042  3042 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:24.120  3042  3042 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:25.131  3042  3042 D AndroidRuntime: Shutting down VM
+12-29 09:26:25.228  3055  3055 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:25.229  3055  3055 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:25.249  3055  3055 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:25.254  3055  3055 D AndroidRuntime: Shutting down VM
+12-29 09:26:26.548  3068  3068 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:26.548  3068  3068 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:26.568  3068  3068 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:26.569  3068  3068 D AndroidRuntime: Shutting down VM
+12-29 09:26:26.656  3078  3078 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:26.657  3078  3078 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:26.677  3078  3078 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:26.989  3078  3078 D AndroidRuntime: Shutting down VM
+12-29 09:26:27.877  3088  3088 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:27.878  3088  3088 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:27.898  3088  3088 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:27.899  3088  3088 D AndroidRuntime: Shutting down VM
+12-29 09:26:27.986  3098  3098 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:27.987  3098  3098 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:28.006  3098  3098 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:28.322  3098  3098 D AndroidRuntime: Shutting down VM
+12-29 09:26:29.211  3108  3108 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:29.212  3108  3108 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:29.232  3108  3108 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:29.233  3108  3108 D AndroidRuntime: Shutting down VM
+12-29 09:26:29.319  3118  3118 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:29.320  3118  3118 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:29.339  3118  3118 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:29.655  3118  3118 D AndroidRuntime: Shutting down VM
+12-29 09:26:30.590  3137  3137 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:30.591  3137  3137 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:30.612  3137  3137 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:31.624  3137  3137 D AndroidRuntime: Shutting down VM
+12-29 09:26:31.719  3149  3149 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:31.720  3149  3149 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:31.740  3149  3149 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:31.743  3149  3149 D AndroidRuntime: Shutting down VM
+12-29 09:26:33.035  3160  3160 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:33.036  3160  3160 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:33.056  3160  3160 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:33.057  3160  3160 D AndroidRuntime: Shutting down VM
+12-29 09:26:33.144  3170  3170 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:33.145  3170  3170 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:33.164  3170  3170 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:33.472  3170  3170 D AndroidRuntime: Shutting down VM
+12-29 09:26:34.362  3180  3180 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:34.362  3180  3180 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:34.382  3180  3180 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:34.383  3180  3180 D AndroidRuntime: Shutting down VM
+12-29 09:26:34.470  3190  3190 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:34.471  3190  3190 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:34.490  3190  3190 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:34.805  3190  3190 D AndroidRuntime: Shutting down VM
+12-29 09:26:35.695  3201  3201 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:35.696  3201  3201 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:35.716  3201  3201 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:35.717  3201  3201 D AndroidRuntime: Shutting down VM
+12-29 09:26:35.804  3211  3211 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:35.805  3211  3211 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:35.824  3211  3211 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:36.138  3211  3211 D AndroidRuntime: Shutting down VM
+12-29 09:26:37.076  3229  3229 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:37.077  3229  3229 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:37.098  3229  3229 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:38.109  3229  3229 D AndroidRuntime: Shutting down VM
+12-29 09:26:38.206  3241  3241 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:38.206  3241  3241 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:38.226  3241  3241 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:38.231  3241  3241 D AndroidRuntime: Shutting down VM
+12-29 09:26:39.524  3252  3252 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:39.525  3252  3252 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:39.544  3252  3252 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:39.546  3252  3252 D AndroidRuntime: Shutting down VM
+12-29 09:26:39.633  3262  3262 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:39.634  3262  3262 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:39.654  3262  3262 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:39.955  3262  3262 D AndroidRuntime: Shutting down VM
+12-29 09:26:40.845  3272  3272 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:40.846  3272  3272 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:40.866  3272  3272 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:40.867  3272  3272 D AndroidRuntime: Shutting down VM
+12-29 09:26:40.956  3282  3282 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:40.956  3282  3282 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:40.976  3282  3282 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:41.289  3282  3282 D AndroidRuntime: Shutting down VM
+12-29 09:26:42.179  3292  3292 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:42.180  3292  3292 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:42.199  3292  3292 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:42.200  3292  3292 D AndroidRuntime: Shutting down VM
+12-29 09:26:42.287  3302  3302 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:42.288  3302  3302 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:42.308  3302  3302 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:42.622  3302  3302 D AndroidRuntime: Shutting down VM
+12-29 09:26:43.514  3315  3315 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:43.514  3315  3315 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:43.536  3315  3315 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:44.548  3315  3315 D AndroidRuntime: Shutting down VM
+12-29 09:26:44.646  3327  3327 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:44.646  3327  3327 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:44.666  3327  3327 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:44.670  3327  3327 D AndroidRuntime: Shutting down VM
+12-29 09:26:45.966  3341  3341 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:45.967  3341  3341 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:45.990  3341  3341 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:47.001  3341  3341 D AndroidRuntime: Shutting down VM
+12-29 09:26:47.136  3361  3361 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:47.137  3361  3361 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:47.158  3361  3361 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:48.168  3361  3361 D AndroidRuntime: Shutting down VM
+12-29 09:26:48.265  3373  3373 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:48.265  3373  3373 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:48.285  3373  3373 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:48.288  3373  3373 D AndroidRuntime: Shutting down VM
+12-29 09:26:49.619  3391  3391 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:49.620  3391  3391 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:49.641  3391  3391 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:50.653  3391  3391 D AndroidRuntime: Shutting down VM
+12-29 09:26:50.748  3403  3403 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:50.748  3403  3403 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:50.768  3403  3403 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:50.771  3403  3403 D AndroidRuntime: Shutting down VM
+12-29 09:26:52.066  3416  3416 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:52.067  3416  3416 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:52.088  3416  3416 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:53.101  3416  3416 D AndroidRuntime: Shutting down VM
+12-29 09:26:53.200  3431  3431 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:53.200  3431  3431 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:53.222  3431  3431 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:54.232  3431  3431 D AndroidRuntime: Shutting down VM
+12-29 09:26:54.331  3443  3443 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:54.332  3443  3443 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:54.351  3443  3443 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:54.353  3443  3443 D AndroidRuntime: Shutting down VM
+12-29 09:26:55.654  3456  3456 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:55.654  3456  3456 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:55.676  3456  3456 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:56.688  3456  3456 D AndroidRuntime: Shutting down VM
+12-29 09:26:56.827  3476  3476 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:56.827  3476  3476 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:56.848  3476  3476 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:26:57.863  3476  3476 D AndroidRuntime: Shutting down VM
+12-29 09:26:57.960  3488  3488 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:57.960  3488  3488 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:57.979  3488  3488 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:57.983  3488  3488 D AndroidRuntime: Shutting down VM
+12-29 09:26:59.273  3499  3499 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:59.274  3499  3499 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:59.293  3499  3499 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:26:59.295  3499  3499 D AndroidRuntime: Shutting down VM
+12-29 09:26:59.381  3509  3509 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:26:59.382  3509  3509 D AndroidRuntime: CheckJNI is OFF
+12-29 09:26:59.402  3509  3509 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:26:59.705  3509  3509 D AndroidRuntime: Shutting down VM
+12-29 09:27:00.595  3519  3519 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:00.595  3519  3519 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:00.616  3519  3519 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:00.616  3519  3519 D AndroidRuntime: Shutting down VM
+12-29 09:27:00.702  3529  3529 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:00.703  3529  3529 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:00.721  3529  3529 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:01.022  3529  3529 D AndroidRuntime: Shutting down VM
+12-29 09:27:01.910  3539  3539 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:01.911  3539  3539 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:01.931  3539  3539 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:01.931  3539  3539 D AndroidRuntime: Shutting down VM
+12-29 09:27:02.017  3549  3549 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:02.018  3549  3549 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:02.036  3549  3549 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:02.338  3549  3549 D AndroidRuntime: Shutting down VM
+12-29 09:27:03.270  3567  3567 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:03.271  3567  3567 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:03.291  3567  3567 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:04.303  3567  3567 D AndroidRuntime: Shutting down VM
+12-29 09:27:04.401  3579  3579 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:04.401  3579  3579 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:04.421  3579  3579 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:04.425  3579  3579 D AndroidRuntime: Shutting down VM
+12-29 09:27:05.720  3593  3593 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:05.721  3593  3593 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:05.742  3593  3593 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:06.753  3593  3593 D AndroidRuntime: Shutting down VM
+12-29 09:27:06.849  3605  3605 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:06.850  3605  3605 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:06.869  3605  3605 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:06.872  3605  3605 D AndroidRuntime: Shutting down VM
+12-29 09:27:08.165  3619  3619 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:08.166  3619  3619 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:08.187  3619  3619 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:09.199  3619  3619 D AndroidRuntime: Shutting down VM
+12-29 09:27:09.298  3634  3634 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:09.299  3634  3634 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:09.320  3634  3634 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:10.330  3634  3634 D AndroidRuntime: Shutting down VM
+12-29 09:27:10.430  3649  3649 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:10.431  3649  3649 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:10.451  3649  3649 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:11.462  3649  3649 D AndroidRuntime: Shutting down VM
+12-29 09:27:11.559  3664  3664 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:11.560  3664  3664 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:11.581  3664  3664 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:12.594  3664  3664 D AndroidRuntime: Shutting down VM
+12-29 09:27:12.690  3676  3676 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:12.691  3676  3676 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:12.710  3676  3676 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:12.714  3676  3676 D AndroidRuntime: Shutting down VM
+12-29 09:27:14.305  3689  3689 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:14.306  3689  3689 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:14.327  3689  3689 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:15.337  3689  3689 D AndroidRuntime: Shutting down VM
+12-29 09:27:15.437  3701  3701 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:15.438  3701  3701 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:15.457  3701  3701 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:15.458  3701  3701 D AndroidRuntime: Shutting down VM
+12-29 09:27:15.542  3711  3711 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:15.543  3711  3711 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:15.561  3711  3711 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:15.872  3711  3711 D AndroidRuntime: Shutting down VM
+12-29 09:27:16.760  3721  3721 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:16.761  3721  3721 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:16.781  3721  3721 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:16.782  3721  3721 D AndroidRuntime: Shutting down VM
+12-29 09:27:16.866  3731  3731 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:16.867  3731  3731 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:16.884  3731  3731 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:17.188  3731  3731 D AndroidRuntime: Shutting down VM
+12-29 09:27:18.076  3741  3741 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:18.077  3741  3741 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:18.096  3741  3741 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:18.097  3741  3741 D AndroidRuntime: Shutting down VM
+12-29 09:27:18.183  3751  3751 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:18.183  3751  3751 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:18.202  3751  3751 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:18.505  3751  3751 D AndroidRuntime: Shutting down VM
+12-29 09:27:19.434  3766  3766 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:19.435  3766  3766 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:19.455  3766  3766 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-29 09:27:19.456  1607  1734 I ActivityManager: Force stopping com.flashlightpro.app appid=10062 user=0: from pid 3766
+12-29 09:27:19.456  1607  1734 I ActivityManager: Killing 2861:com.flashlightpro.app/u0a62 (adj 0): stop com.flashlightpro.app
+12-29 09:27:19.458  1607  1734 W ActivityManager: Force removing ActivityRecord{c7c029 u0 com.flashlightpro.app/.MainActivity t6}: app died, no saved state
+12-29 09:27:19.458  1607  1654 W InputDispatcher: channel '35d790c com.flashlightpro.app/com.flashlightpro.app.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-29 09:27:19.458  1607  1654 E InputDispatcher: channel '35d790c com.flashlightpro.app/com.flashlightpro.app.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-29 09:27:19.464  1607  1734 W InputDispatcher: Attempted to unregister already unregistered input channel '35d790c com.flashlightpro.app/com.flashlightpro.app.MainActivity (server)'
+12-29 09:27:19.464  1607  1734 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.AppWindowToken.removeAllWindows:530 com.android.server.wm.AppWindowToken.removeAppFromTaskLocked:326 
+12-29 09:27:19.466  3766  3766 D AndroidRuntime: Shutting down VM
+12-29 09:27:19.568  3776  3776 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:19.568  3776  3776 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:19.593  3776  3776 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-29 09:27:19.594  1607  1935 I ActivityManager: START u0 {flg=0x10000000 cmp=com.flashlightpro.app/.MainActivity} from uid 2000 on display 0
+12-29 09:27:19.607  1607  1618 I ActivityManager: Start proc 3786:com.flashlightpro.app/u0a62 for activity com.flashlightpro.app/.MainActivity
+12-29 09:27:20.197  1607  1635 I ActivityManager: Displayed com.flashlightpro.app/.MainActivity: +601ms
+12-29 09:27:20.197  3776  3776 D AndroidRuntime: Shutting down VM
+12-29 09:27:20.221  1607  1635 I WindowManager: Destroying surface Surface(name=Starting com.flashlightpro.app) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:27:23.293  3805  3805 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:23.293  3805  3805 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:23.312  3805  3805 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:23.314  3805  3805 D AndroidRuntime: Shutting down VM
+12-29 09:27:23.399  3815  3815 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:23.400  3815  3815 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:23.418  3815  3815 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:23.722  3815  3815 D AndroidRuntime: Shutting down VM
+12-29 09:27:24.611  3825  3825 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:24.611  3825  3825 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:24.630  3825  3825 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:24.632  3825  3825 D AndroidRuntime: Shutting down VM
+12-29 09:27:24.718  3835  3835 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:24.719  3835  3835 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:24.737  3835  3835 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:25.038  3835  3835 D AndroidRuntime: Shutting down VM
+12-29 09:27:25.621  3786  3845 D ProfileInstaller: Skipping profile installation for com.flashlightpro.app
+12-29 09:27:25.927  3846  3846 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:25.928  3846  3846 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:25.948  3846  3846 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:25.949  3846  3846 D AndroidRuntime: Shutting down VM
+12-29 09:27:26.036  3856  3856 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:26.037  3856  3856 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:26.056  3856  3856 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:26.372  3856  3856 D AndroidRuntime: Shutting down VM
+12-29 09:27:27.303  3874  3874 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:27.304  3874  3874 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:27.325  3874  3874 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:28.447  3874  3874 D AndroidRuntime: Shutting down VM
+12-29 09:27:28.543  3886  3886 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:28.544  3886  3886 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:28.563  3886  3886 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:28.568  3886  3886 D AndroidRuntime: Shutting down VM
+12-29 09:27:29.864  3899  3899 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:29.865  3899  3899 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:29.886  3899  3899 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:30.901  3899  3899 D AndroidRuntime: Shutting down VM
+12-29 09:27:31.000  3914  3914 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:31.001  3914  3914 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:31.022  3914  3914 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:32.036  3914  3914 D AndroidRuntime: Shutting down VM
+12-29 09:27:32.136  3929  3929 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:32.137  3929  3929 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:32.158  3929  3929 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:33.171  3929  3929 D AndroidRuntime: Shutting down VM
+12-29 09:27:33.274  3944  3944 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:33.274  3944  3944 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:33.295  3944  3944 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:34.306  3944  3944 D AndroidRuntime: Shutting down VM
+12-29 09:27:34.404  3959  3959 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:34.405  3959  3959 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:34.426  3959  3959 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:35.442  3959  3959 D AndroidRuntime: Shutting down VM
+12-29 09:27:35.537  3971  3971 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:35.538  3971  3971 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:35.557  3971  3971 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:35.561  3971  3971 D AndroidRuntime: Shutting down VM
+12-29 09:27:36.854  3986  3986 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:36.855  3986  3986 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:36.876  3986  3986 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:37.888  3986  3986 D AndroidRuntime: Shutting down VM
+12-29 09:27:37.984  3998  3998 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:37.985  3998  3998 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:38.004  3998  3998 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:38.008  3998  3998 D AndroidRuntime: Shutting down VM
+12-29 09:27:39.297  4009  4009 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:39.298  4009  4009 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:39.317  4009  4009 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:39.319  4009  4009 D AndroidRuntime: Shutting down VM
+12-29 09:27:39.404  4019  4019 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:39.405  4019  4019 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:39.424  4019  4019 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:39.739  4019  4019 D AndroidRuntime: Shutting down VM
+12-29 09:27:40.628  4029  4029 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:40.628  4029  4029 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:40.648  4029  4029 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:40.649  4029  4029 D AndroidRuntime: Shutting down VM
+12-29 09:27:40.735  4039  4039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:40.735  4039  4039 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:40.754  4039  4039 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:41.055  4039  4039 D AndroidRuntime: Shutting down VM
+12-29 09:27:41.944  4049  4049 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:41.945  4049  4049 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:41.964  4049  4049 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-29 09:27:41.965  4049  4049 D AndroidRuntime: Shutting down VM
+12-29 09:27:42.052  4059  4059 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:42.052  4059  4059 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:42.071  4059  4059 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:42.372  4059  4059 D AndroidRuntime: Shutting down VM
+12-29 09:27:43.263  4072  4072 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:43.264  4072  4072 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:43.284  4072  4072 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:44.297  4072  4072 D AndroidRuntime: Shutting down VM
+12-29 09:27:44.393  4084  4084 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:44.394  4084  4084 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:44.413  4084  4084 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:44.417  4084  4084 D AndroidRuntime: Shutting down VM
+12-29 09:27:45.705  4095  4095 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:45.706  4095  4095 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:45.726  4095  4095 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:45.728  4095  4095 D AndroidRuntime: Shutting down VM
+12-29 09:27:47.321  4108  4108 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:47.321  4108  4108 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:47.343  4108  4108 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:48.355  4108  4108 D AndroidRuntime: Shutting down VM
+12-29 09:27:48.451  4120  4120 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:48.452  4120  4120 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:48.471  4120  4120 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-29 09:27:48.476  4120  4120 D AndroidRuntime: Shutting down VM
+12-29 09:27:49.765  4131  4131 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:49.765  4131  4131 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:49.785  4131  4131 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-29 09:27:49.786  4131  4131 D AndroidRuntime: Shutting down VM
+12-29 09:27:49.861  1607  1734 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-29 09:27:49.905  1607  1635 I WindowManager: Screen frozen for +117ms due to Window{a32f6e1 u0 com.flashlightpro.app/com.flashlightpro.app.MainActivity}
+12-29 09:27:52.925  4150  4150 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:52.925  4150  4150 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:52.946  4150  4150 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 09:27:53.959  4150  4150 D AndroidRuntime: Shutting down VM
+12-29 09:27:54.055  4162  4162 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:54.055  4162  4162 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:54.074  4162  4162 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-29 09:27:54.079  4162  4162 D AndroidRuntime: Shutting down VM
+12-29 09:27:54.106  1607  1734 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-29 09:27:56.169  4172  4172 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 09:27:56.170  4172  4172 D AndroidRuntime: CheckJNI is OFF
+12-29 09:27:56.190  4172  4172 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-29 09:27:56.203  1607  1619 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flashlightpro.app/.MainActivity} from uid 2000 on display 0
+12-29 09:27:56.271  1607  1635 I ActivityManager: Displayed com.flashlightpro.app/.MainActivity: +66ms
+12-29 09:27:56.293  1607  1935 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowManagerService.tryStartExitingAnimation:3017 com.android.server.wm.WindowManagerService.relayoutWindow:2897 com.android.server.wm.Session.relayout:215 android.view.IWindowSession$Stub.onTransact:286 com.android.server.wm.Session.onTransact:136 
+12-29 09:27:56.688  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:27:56.921  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:27:57.138  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:27:57.165  1607  1935 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flashlightpro.app/.MainActivity} from uid 2000 on display 0
+12-29 09:27:57.202  1607  1635 I ActivityManager: Displayed com.flashlightpro.app/.MainActivity: +35ms
+12-29 09:27:57.226  1607  2041 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowManagerService.tryStartExitingAnimation:3017 com.android.server.wm.WindowManagerService.relayoutWindow:2897 com.android.server.wm.Session.relayout:215 android.view.IWindowSession$Stub.onTransact:286 com.android.server.wm.Session.onTransact:136 
+12-29 09:27:57.922  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:27:57.972  1607  1619 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-29 09:27:58.232  1607  2200 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-29 09:27:58.656  1607  2200 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-29 09:27:59.055  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:28:00.395  1607  1935 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flashlightpro.app/.MainActivity} from uid 2000 on display 0
+12-29 09:28:00.453  1607  1635 I ActivityManager: Displayed com.flashlightpro.app/.MainActivity: +46ms
+12-29 09:28:00.474  1607  1618 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowManagerService.tryStartExitingAnimation:3017 com.android.server.wm.WindowManagerService.relayoutWindow:2897 com.android.server.wm.Session.relayout:215 android.view.IWindowSession$Stub.onTransact:286 com.android.server.wm.Session.onTransact:136 
+12-29 09:28:00.838  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:28:01.407  1607  1619 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-29 09:28:01.434  1607  2041 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flashlightpro.app/.MainActivity} from uid 2000 on display 0
+12-29 09:28:01.468  1607  1635 I ActivityManager: Displayed com.flashlightpro.app/.MainActivity: +33ms
+12-29 09:28:01.492  1607  1619 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.WindowManagerService.tryStartExitingAnimation:3017 com.android.server.wm.WindowManagerService.relayoutWindow:2897 com.android.server.wm.Session.relayout:215 android.view.IWindowSession$Stub.onTransact:286 com.android.server.wm.Session.onTransact:136 
+12-29 09:28:02.442  1607  2200 I ActivityManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.flashlightpro.app/.MainActivity} from uid 2000 on display 0
+12-29 09:28:02.494  1607  1635 I ActivityManager: Displayed com.flashlightpro.app/.MainActivity: +51ms
+12-29 09:28:02.538  1607  2200 I WindowManager: Destroying surface Surface(name=com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.AppWindowToken.notifyAppStopped:389 com.android.server.wm.WindowManagerService.notifyAppStopped:4456 com.android.server.am.ActivityStack.activityStoppedLocked:1252 com.android.server.am.ActivityManagerService.activityStopped:6903 
+12-29 09:28:03.350  1607  1619 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-29 09:28:03.443  1607  1618 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.removeLocked:1449 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2478 com.android.server.wm.WindowManagerService.removeWindowLocked:2436 com.android.server.wm.WindowManagerService.removeWindowLocked:2305 com.android.server.wm.WindowManagerService.removeWindow:2300 com.android.server.wm.Session.remove:193 
+12-29 09:28:04.688  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:28:05.005  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:28:05.156  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:28:05.938  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:28:06.188  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:28:06.605  1607  1635 I WindowManager: Destroying surface Surface(name=AtchDlg:com.flashlightpro.app/com.flashlightpro.app.MainActivity) called by com.android.server.wm.WindowStateAnimator.destroySurface:2014 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:881 com.android.server.wm.WindowState.destroyOrSaveSurface:2073 com.android.server.wm.AppWindowToken.destroySurfaces:363 com.android.server.wm.WindowStateAnimator.finishExit:565 com.android.server.wm.WindowStateAnimator.stepAnimationLocked:491 com.android.server.wm.WindowAnimator.updateWindowsLocked:303 com.android.server.wm.WindowAnimator.animateLocked:704 
+12-29 09:28:06.616  4172  4172 I AndroidRuntime: VM exiting with result code 0.

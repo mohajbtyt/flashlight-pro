@@ -1,0 +1,54 @@
+== size (bytes)
+987893
+== sha256
+ec985c3bc015362e4a4a272eaeb4e0d641c6bf0da8014687069bfa1f0eb55b5f  FlashLightPro-1.0.0.apk
+== signature
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 675f1696f85d1ffccd418b77720fd7e05de15932bfb9328fb3a3314180f3fbbf
+Signer #1 certificate SHA-1 digest: 4f5fa4c4eff19ab60182f566b8fb82fc6e6b3656
+Signer #1 certificate MD5 digest: b281ec7e9f37552808691920784b1888
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: bd4d0c05cd0dd1e459d15856c6ac2a48a1bade2fcc2b1b27119f2c019a09993f
+Signer #1 public key SHA-1 digest: bfd431d541c9fbbf86ddc3acfa7ac616b7a652e0
+Signer #1 public key MD5 digest: d937885f19041e05a4c5efbb3ed599d1
+== zipalign
+Verification successful
+== badging
+package: name='com.flashlightpro.app' versionCode='1' versionName='1.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+minSdkVersion:'24'
+targetSdkVersion:'36'
+uses-permission: name='com.flashlightpro.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'FlashLight Pro'
+application-icon-160:'res/BW.xml'
+application-icon-240:'res/BW.xml'
+application-icon-320:'res/BW.xml'
+application-icon-480:'res/BW.xml'
+application-icon-640:'res/BW.xml'
+application-icon-65534:'res/BW.xml'
+application: label='FlashLight Pro' icon='res/BW.xml'
+launchable-activity: name='com.flashlightpro.app.MainActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature-not-required: name='android.hardware.camera'
+  uses-feature-not-required: name='android.hardware.camera.flash'
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+main
+other-receivers
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--'
+densities: '160' '240' '320' '480' '640' '65534'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+== permissions
+package: com.flashlightpro.app
+permission: com.flashlightpro.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='com.flashlightpro.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'

@@ -1,0 +1,372 @@
+:Monkey: seed=7 count=1500
+:AllowPackage: com.flashlightpro.app
+:IncludeCategory: android.intent.category.LAUNCHER
+:IncludeCategory: android.intent.category.MONKEY
+// Event percentages:
+//   0: 17.64706%
+//   1: 11.764707%
+//   2: 2.3529413%
+//   3: 17.64706%
+//   4: -0.0%
+//   5: -0.0%
+//   6: 29.411766%
+//   7: 17.64706%
+//   8: -0.0%
+//   9: 2.3529413%
+//   10: 1.1764706%
+//   11: -0.0%
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.flashlightpro.app/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.flashlightpro.app/.MainActivity } in package com.flashlightpro.app
+:Sending Touch (ACTION_DOWN): 0:(100.0,654.0)
+:Sending Touch (ACTION_UP): 0:(114.06713,660.90344)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,3.0)
+:Sending Touch (ACTION_DOWN): 0:(332.0,618.0)
+:Sending Touch (ACTION_UP): 0:(362.23276,670.57697)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-1.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(396.0,180.0)
+:Sending Touch (ACTION_UP): 0:(392.8779,187.66016)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,1.0)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-5.0)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(275.0,721.0)
+:Sending Touch (ACTION_UP): 0:(274.0934,720.2757)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,0.0)
+    //[calendar_time:2026-12-29 09:27:56.866  system_uptime:157628]
+    // Sending event #100
+:Sending Touch (ACTION_DOWN): 0:(165.0,307.0)
+:Sending Touch (ACTION_UP): 0:(162.41542,297.78766)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,2.0)
+:Sending Touch (ACTION_DOWN): 0:(325.0,160.0)
+:Sending Touch (ACTION_UP): 0:(333.619,170.1393)
+:Sending Touch (ACTION_DOWN): 0:(99.0,278.0)
+:Sending Touch (ACTION_UP): 0:(95.209015,273.82416)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-5.0)
+:Sending Touch (ACTION_DOWN): 0:(16.0,600.0)
+:Sending Touch (ACTION_UP): 0:(9.901855,602.95624)
+:Sending Touch (ACTION_DOWN): 0:(360.0,36.0)
+:Sending Touch (ACTION_UP): 0:(411.2986,0.0)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.flashlightpro.app/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.flashlightpro.app/.MainActivity } in package com.flashlightpro.app
+:Sending Touch (ACTION_DOWN): 0:(140.0,38.0)
+:Sending Touch (ACTION_UP): 0:(209.2604,64.579605)
+:Sending Touch (ACTION_DOWN): 0:(270.0,114.0)
+:Sending Touch (ACTION_UP): 0:(277.8288,114.00137)
+:Sending Touch (ACTION_DOWN): 0:(433.0,321.0)
+:Sending Touch (ACTION_UP): 0:(407.151,351.12988)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,-1.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(371.0,126.0)
+:Sending Touch (ACTION_UP): 0:(324.22345,100.58416)
+:Sending Touch (ACTION_DOWN): 0:(1.0,503.0)
+:Sending Touch (ACTION_UP): 0:(0.0,466.48712)
+:Sending Touch (ACTION_DOWN): 0:(167.0,383.0)
+:Sending Touch (ACTION_UP): 0:(171.38939,397.13397)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,-2.0)
+    //[calendar_time:2026-12-29 09:27:57.513  system_uptime:158275]
+    // Sending event #200
+:Sending Touch (ACTION_DOWN): 0:(15.0,155.0)
+:Sending Touch (ACTION_UP): 0:(0.0,169.59445)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,-5.0)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,3.0)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,4.0)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,3.0)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-1.0)
+:Sending Touch (ACTION_DOWN): 0:(400.0,366.0)
+:Sending Touch (ACTION_UP): 0:(397.5065,360.85083)
+:Sending Touch (ACTION_DOWN): 0:(429.0,740.0)
+:Sending Touch (ACTION_UP): 0:(409.72504,747.3874)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,3.0)
+    //[calendar_time:2026-12-29 09:27:57.923  system_uptime:158684]
+    // Sending event #300
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(113.0,212.0)
+:Sending Touch (ACTION_UP): 0:(111.86009,212.62338)
+:Sending Flip keyboardOpen=false
+Got IOException performing flipjava.io.IOException: write failed: EINVAL (Invalid argument)
+    // Injection Failed
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,-5.0)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-2.0)
+:Sending Touch (ACTION_DOWN): 0:(432.0,9.0)
+:Sending Touch (ACTION_UP): 0:(435.2759,28.716858)
+:Sending Touch (ACTION_DOWN): 0:(319.0,792.0)
+:Sending Touch (ACTION_UP): 0:(316.6283,788.92694)
+:Sending Touch (ACTION_DOWN): 0:(425.0,231.0)
+:Sending Touch (ACTION_UP): 0:(424.1519,236.06396)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-5.0)
+:Sending Touch (ACTION_DOWN): 0:(22.0,762.0)
+:Sending Touch (ACTION_UP): 0:(27.990566,760.3273)
+:Sending Touch (ACTION_DOWN): 0:(47.0,556.0)
+:Sending Touch (ACTION_UP): 0:(36.150978,540.8747)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,3.0)
+:Sending Touch (ACTION_DOWN): 0:(72.0,347.0)
+    //[calendar_time:2026-12-29 09:27:58.653  system_uptime:159415]
+    // Sending event #400
+:Sending Touch (ACTION_UP): 0:(65.207466,330.97778)
+:Sending Touch (ACTION_DOWN): 0:(65.0,547.0)
+:Sending Touch (ACTION_UP): 0:(130.34369,620.419)
+:Sending Touch (ACTION_DOWN): 0:(316.0,798.0)
+:Sending Touch (ACTION_UP): 0:(306.838,800.0)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(246.0,183.0)
+:Sending Touch (ACTION_UP): 0:(247.89847,183.21579)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,2.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(290.0,650.0)
+:Sending Touch (ACTION_UP): 0:(287.196,633.6476)
+:Sending Touch (ACTION_DOWN): 0:(144.0,89.0)
+:Sending Touch (ACTION_UP): 0:(143.98134,91.78793)
+:Sending Touch (ACTION_DOWN): 0:(90.0,72.0)
+:Sending Touch (ACTION_UP): 0:(92.72787,83.51279)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,2.0)
+:Sending Touch (ACTION_DOWN): 0:(68.0,266.0)
+:Sending Touch (ACTION_UP): 0:(69.14108,264.9772)
+:Sending Touch (ACTION_DOWN): 0:(455.0,793.0)
+:Sending Touch (ACTION_UP): 0:(451.61887,800.0)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,3.0)
+    //[calendar_time:2026-12-29 09:27:59.360  system_uptime:160122]
+    // Sending event #500
+:Sending Trackball (ACTION_MOVE): 0:(4.0,-1.0)
+:Sending Flip keyboardOpen=true
+Got IOException performing flipjava.io.IOException: write failed: EINVAL (Invalid argument)
+    // Injection Failed
+:Sending Touch (ACTION_DOWN): 0:(306.0,78.0)
+:Sending Touch (ACTION_UP): 0:(302.38187,55.916428)
+:Sending Touch (ACTION_DOWN): 0:(264.0,147.0)
+:Sending Touch (ACTION_UP): 0:(344.76495,103.21281)
+:Sending Touch (ACTION_DOWN): 0:(103.0,374.0)
+:Sending Touch (ACTION_UP): 0:(56.944134,319.27972)
+:Sending Touch (ACTION_DOWN): 0:(374.0,228.0)
+:Sending Touch (ACTION_UP): 0:(366.0629,234.14398)
+:Sending Touch (ACTION_DOWN): 0:(203.0,348.0)
+:Sending Touch (ACTION_UP): 0:(203.55013,348.5236)
+:Sending Flip keyboardOpen=false
+Got IOException performing flipjava.io.IOException: write failed: EINVAL (Invalid argument)
+    // Injection Failed
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,-4.0)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-2.0)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,-2.0)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,1.0)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,0.0)
+    //[calendar_time:2026-12-29 09:27:59.827  system_uptime:160589]
+    // Sending event #600
+:Sending Touch (ACTION_DOWN): 0:(440.0,558.0)
+:Sending Touch (ACTION_UP): 0:(441.28033,548.4966)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-2.0)
+:Sending Touch (ACTION_DOWN): 0:(472.0,532.0)
+:Sending Touch (ACTION_UP): 0:(465.7503,535.0195)
+:Sending Touch (ACTION_DOWN): 0:(399.0,309.0)
+:Sending Touch (ACTION_UP): 0:(396.79282,315.96655)
+:Sending Flip keyboardOpen=true
+Got IOException performing flipjava.io.IOException: write failed: EINVAL (Invalid argument)
+    // Injection Failed
+:Sending Touch (ACTION_DOWN): 0:(350.0,211.0)
+:Sending Touch (ACTION_UP): 0:(357.39215,213.99803)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(354.0,443.0)
+:Sending Touch (ACTION_UP): 0:(361.83264,440.1968)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.flashlightpro.app/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.flashlightpro.app/.MainActivity } in package com.flashlightpro.app
+:Sending Trackball (ACTION_MOVE): 0:(2.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(469.0,554.0)
+:Sending Touch (ACTION_UP): 0:(457.43225,551.4036)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+    //[calendar_time:2026-12-29 09:28:00.803  system_uptime:161565]
+    // Sending event #700
+:Sending Touch (ACTION_DOWN): 0:(373.0,554.0)
+:Sending Touch (ACTION_UP): 0:(380.99307,570.01776)
+:Sending Touch (ACTION_DOWN): 0:(55.0,382.0)
+:Sending Touch (ACTION_UP): 0:(55.589516,382.73145)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,-2.0)
+:Sending Touch (ACTION_DOWN): 0:(164.0,101.0)
+:Sending Touch (ACTION_UP): 0:(223.74812,127.20305)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(104.0,99.0)
+:Sending Touch (ACTION_UP): 0:(115.4897,92.61153)
+:Sending Touch (ACTION_DOWN): 0:(176.0,47.0)
+:Sending Touch (ACTION_UP): 0:(182.23483,51.595676)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,-4.0)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.flashlightpro.app/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.flashlightpro.app/.MainActivity } in package com.flashlightpro.app
+:Sending Flip keyboardOpen=false
+Got IOException performing flipjava.io.IOException: write failed: EINVAL (Invalid argument)
+    // Injection Failed
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,2.0)
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,-4.0)
+    //[calendar_time:2026-12-29 09:28:01.505  system_uptime:162267]
+    // Sending event #800
+:Sending Trackball (ACTION_MOVE): 0:(-2.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(131.0,653.0)
+:Sending Touch (ACTION_UP): 0:(113.18613,659.1949)
+:Sending Touch (ACTION_DOWN): 0:(87.0,633.0)
+:Sending Touch (ACTION_UP): 0:(95.63263,654.5975)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-4.0)
+:Sending Touch (ACTION_DOWN): 0:(91.0,476.0)
+:Sending Touch (ACTION_UP): 0:(103.83497,485.68323)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,-1.0)
+:Sending Touch (ACTION_DOWN): 0:(188.0,268.0)
+:Sending Touch (ACTION_UP): 0:(253.40994,224.10822)
+:Sending Touch (ACTION_DOWN): 0:(360.0,479.0)
+:Sending Touch (ACTION_UP): 0:(360.49576,480.47333)
+:Sending Touch (ACTION_DOWN): 0:(29.0,581.0)
+:Sending Touch (ACTION_UP): 0:(23.702362,560.9925)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.flashlightpro.app/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.flashlightpro.app/.MainActivity } in package com.flashlightpro.app
+    //[calendar_time:2026-12-29 09:28:02.507  system_uptime:163269]
+    // Sending event #900
+:Sending Touch (ACTION_DOWN): 0:(182.0,558.0)
+:Sending Touch (ACTION_UP): 0:(146.55145,537.27826)
+:Sending Touch (ACTION_DOWN): 0:(365.0,626.0)
+:Sending Touch (ACTION_UP): 0:(375.08606,606.2731)
+:Sending Touch (ACTION_DOWN): 0:(244.0,685.0)
+:Sending Touch (ACTION_UP): 0:(263.61954,741.03516)
+:Sending Touch (ACTION_DOWN): 0:(424.0,525.0)
+:Sending Touch (ACTION_UP): 0:(430.52673,525.53424)
+:Sending Touch (ACTION_DOWN): 0:(231.0,178.0)
+:Sending Touch (ACTION_UP): 0:(203.77127,155.11887)
+:Sending Touch (ACTION_DOWN): 0:(314.0,421.0)
+:Sending Touch (ACTION_UP): 0:(314.71692,422.98987)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,-3.0)
+:Sending Touch (ACTION_DOWN): 0:(390.0,35.0)
+:Sending Touch (ACTION_UP): 0:(383.95053,34.916588)
+:Sending Touch (ACTION_DOWN): 0:(289.0,153.0)
+:Sending Touch (ACTION_UP): 0:(291.17188,152.20827)
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.android.settings/.DevelopmentSettings } in package com.android.settings
+:Sending Touch (ACTION_DOWN): 0:(379.0,292.0)
+:Sending Touch (ACTION_UP): 0:(420.59933,245.17569)
+:Sending Touch (ACTION_DOWN): 0:(377.0,142.0)
+:Sending Touch (ACTION_UP): 0:(327.268,152.65405)
+:Sending Touch (ACTION_DOWN): 0:(256.0,318.0)
+:Sending Touch (ACTION_UP): 0:(295.92667,338.70132)
+:Sending Touch (ACTION_DOWN): 0:(440.0,294.0)
+:Sending Touch (ACTION_UP): 0:(435.1409,299.2132)
+    //[calendar_time:2026-12-29 09:28:03.474  system_uptime:164236]
+    // Sending event #1000
+    //[calendar_time:2026-12-29 09:28:03.505  system_uptime:164266]
+    // Sending event #1000
+:Sending Trackball (ACTION_MOVE): 0:(1.0,3.0)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,-4.0)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,-5.0)
+:Sending Touch (ACTION_DOWN): 0:(106.0,259.0)
+:Sending Touch (ACTION_UP): 0:(109.5296,350.73166)
+:Sending Touch (ACTION_DOWN): 0:(144.0,556.0)
+:Sending Touch (ACTION_UP): 0:(45.381683,523.7207)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,2.0)
+:Sending Flip keyboardOpen=true
+Got IOException performing flipjava.io.IOException: write failed: EINVAL (Invalid argument)
+    // Injection Failed
+:Sending Touch (ACTION_DOWN): 0:(349.0,3.0)
+:Sending Touch (ACTION_UP): 0:(267.64227,35.774517)
+:Sending Touch (ACTION_DOWN): 0:(464.0,757.0)
+:Sending Touch (ACTION_UP): 0:(469.258,753.56964)
+:Sending Touch (ACTION_DOWN): 0:(23.0,691.0)
+:Sending Touch (ACTION_UP): 0:(25.541183,691.10583)
+:Sending Touch (ACTION_DOWN): 0:(252.0,184.0)
+:Sending Touch (ACTION_UP): 0:(240.93973,190.43158)
+:Sending Touch (ACTION_DOWN): 0:(295.0,665.0)
+    //[calendar_time:2026-12-29 09:28:04.008  system_uptime:164770]
+    // Sending event #1100
+:Sending Touch (ACTION_UP): 0:(245.54385,600.72375)
+:Sending Touch (ACTION_DOWN): 0:(423.0,312.0)
+:Sending Touch (ACTION_UP): 0:(441.04764,321.45413)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(21.0,487.0)
+:Sending Touch (ACTION_UP): 0:(41.84692,488.80853)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(325.0,497.0)
+:Sending Touch (ACTION_UP): 0:(236.73788,460.7352)
+:Sending Touch (ACTION_DOWN): 0:(35.0,474.0)
+:Sending Touch (ACTION_UP): 0:(95.36302,410.26404)
+:Sending Touch (ACTION_DOWN): 0:(292.0,198.0)
+:Sending Touch (ACTION_UP): 0:(187.21982,239.2397)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+:Sending Touch (ACTION_DOWN): 0:(87.0,135.0)
+:Sending Touch (ACTION_UP): 0:(20.465052,65.95132)
+    //[calendar_time:2026-12-29 09:28:04.440  system_uptime:165202]
+    // Sending event #1200
+    //[calendar_time:2026-12-29 09:28:04.471  system_uptime:165232]
+    // Sending event #1200
+:Sending Touch (ACTION_DOWN): 0:(46.0,432.0)
+:Sending Touch (ACTION_UP): 0:(36.059544,424.95544)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,-3.0)
+:Sending Trackball (ACTION_UP): 0:(0.0,0.0)
+:Sending Trackball (ACTION_MOVE): 0:(-5.0,-5.0)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,-4.0)
+:Sending Touch (ACTION_DOWN): 0:(329.0,148.0)
+:Sending Touch (ACTION_UP): 0:(347.36496,156.08746)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,0.0)
+:Sending Touch (ACTION_DOWN): 0:(215.0,754.0)
+:Sending Touch (ACTION_UP): 0:(195.0344,765.3803)
+:Sending Touch (ACTION_DOWN): 0:(173.0,407.0)
+:Sending Touch (ACTION_UP): 0:(192.19806,347.85452)
+:Sending Touch (ACTION_DOWN): 0:(395.0,285.0)
+:Sending Touch (ACTION_UP): 0:(379.6438,282.04465)
+:Sending Touch (ACTION_DOWN): 0:(230.0,656.0)
+:Sending Touch (ACTION_UP): 0:(272.8789,594.4343)
+:Sending Touch (ACTION_DOWN): 0:(313.0,493.0)
+:Sending Touch (ACTION_UP): 0:(319.78192,486.47946)
+    //[calendar_time:2026-12-29 09:28:05.221  system_uptime:165983]
+    // Sending event #1300
+    //[calendar_time:2026-12-29 09:28:05.251  system_uptime:166013]
+    // Sending event #1300
+:Sending Touch (ACTION_DOWN): 0:(464.0,377.0)
+:Sending Touch (ACTION_UP): 0:(464.5518,378.69647)
+:Sending Touch (ACTION_DOWN): 0:(0.0,733.0)
+:Sending Touch (ACTION_UP): 0:(0.7968034,719.3454)
+:Sending Touch (ACTION_DOWN): 0:(320.0,79.0)
+:Sending Touch (ACTION_UP): 0:(322.84924,84.89732)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,-5.0)
+:Sending Touch (ACTION_DOWN): 0:(155.0,423.0)
+:Sending Touch (ACTION_UP): 0:(150.64043,419.13928)
+:Sending Trackball (ACTION_MOVE): 0:(4.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(321.0,538.0)
+:Sending Touch (ACTION_UP): 0:(310.94995,489.39273)
+:Sending Touch (ACTION_DOWN): 0:(278.0,418.0)
+:Sending Touch (ACTION_UP): 0:(287.33142,425.64746)
+:Sending Trackball (ACTION_MOVE): 0:(-4.0,-4.0)
+:Sending Flip keyboardOpen=false
+Got IOException performing flipjava.io.IOException: write failed: EINVAL (Invalid argument)
+    // Injection Failed
+:Sending Touch (ACTION_DOWN): 0:(101.0,790.0)
+:Sending Touch (ACTION_UP): 0:(49.266457,787.64465)
+:Sending Touch (ACTION_DOWN): 0:(253.0,684.0)
+:Sending Touch (ACTION_UP): 0:(254.91805,680.6352)
+:Sending Touch (ACTION_DOWN): 0:(204.0,796.0)
+:Sending Touch (ACTION_UP): 0:(263.71838,800.0)
+:Sending Trackball (ACTION_MOVE): 0:(0.0,1.0)
+:Sending Trackball (ACTION_MOVE): 0:(1.0,3.0)
+    //[calendar_time:2026-12-29 09:28:05.935  system_uptime:166697]
+    // Sending event #1400
+:Sending Touch (ACTION_DOWN): 0:(22.0,131.0)
+:Sending Touch (ACTION_UP): 0:(46.83811,151.96448)
+:Sending Touch (ACTION_DOWN): 0:(369.0,164.0)
+:Sending Touch (ACTION_UP): 0:(368.80127,164.07947)
+:Sending Trackball (ACTION_MOVE): 0:(3.0,1.0)
+:Sending Touch (ACTION_DOWN): 0:(190.0,91.0)
+:Sending Touch (ACTION_UP): 0:(179.8082,75.91744)
+:Sending Touch (ACTION_DOWN): 0:(283.0,68.0)
+:Sending Touch (ACTION_UP): 0:(283.94427,70.71932)
+:Sending Trackball (ACTION_MOVE): 0:(-3.0,-4.0)
+:Sending Flip keyboardOpen=true
+Got IOException performing flipjava.io.IOException: write failed: EINVAL (Invalid argument)
+    // Injection Failed
+:Sending Trackball (ACTION_MOVE): 0:(0.0,4.0)
+:Sending Trackball (ACTION_MOVE): 0:(-1.0,-3.0)
+:Sending Touch (ACTION_DOWN): 0:(44.0,113.0)
+:Sending Touch (ACTION_UP): 0:(43.96065,113.77315)
+:Sending Touch (ACTION_DOWN): 0:(361.0,385.0)
+:Sending Touch (ACTION_UP): 0:(353.40128,367.5741)
+:Sending Touch (ACTION_DOWN): 0:(118.0,195.0)
+:Sending Touch (ACTION_UP): 0:(126.83735,190.86482)
+:Sending Touch (ACTION_DOWN): 0:(28.0,352.0)
+:Sending Touch (ACTION_UP): 0:(0.0,335.9027)
+:Sending Trackball (ACTION_MOVE): 0:(2.0,-5.0)
+Events injected: 1500
+:Sending rotation degree=0, persist=false
+:Dropped: keys=0 pointers=0 trackballs=0 flips=8 rotations=0
+## Network stats: elapsed time=10413ms (0ms mobile, 0ms wifi, 10413ms not connected)
+// Monkey finished
