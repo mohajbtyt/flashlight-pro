@@ -3,6 +3,8 @@ name: Android build
 on:
   push:
     branches: [main]
+    # Documentation changes must not replace an already released APK.
+    paths-ignore: ["**.md", "docs/**"]
   pull_request:
   workflow_dispatch:
 

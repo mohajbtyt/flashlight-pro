@@ -110,6 +110,36 @@ def torch_events():
     return [line.strip() for line in shell("dumpsys media.camera").splitlines() if "Torch for camera" in line]
 
 
+def torch_transitions(since):
+    """(milliseconds, lit) for each torch change the camera HAL logged after `since`."""
+    changes = []
+    for line in adb("logcat", "-d", "-v", "threadtime").splitlines():
+        found = re.match(r"(\S+ (\d+):(\d+):(\d+)\.(\d+)).*torch status is now AVAILABLE_(ON|OFF)", line)
+        if found and found[1][:14] >= since:
+            hours, minutes, seconds, millis = (int(found[i]) for i in range(2, 6))
+            changes.append((((hours * 60 + minutes) * 60 + seconds) * 1000 + millis, found[6] == "ON"))
+    return changes
+
+
+def check_timing(mode, changes):
+    (out / f"timing_{mode}.txt").write_text(
+        "\n".join(f"{t} {'on' if lit else 'off'}" for t, lit in changes) + "\n")
+    lit = [b[0] - a[0] for a, b in zip(changes, changes[1:]) if a[1] and not b[1]]
+    dark = [b[0] - a[0] for a, b in zip(changes, changes[1:]) if not a[1] and b[1]]
+    if len(lit) < 4 or not dark:
+        check(f"{mode} flashes the torch repeatedly", False, f"{len(changes)} changes logged")
+        return
+    median = lambda values: sorted(values)[len(values) // 2]
+    if mode == "Strobe":
+        check("Strobe runs at 5 Hz", abs(median(lit) - 100) <= 30 and abs(median(dark) - 100) <= 30,
+              f"{len(lit)} flashes, median {median(lit)} ms lit / {median(dark)} ms dark")
+    else:
+        # Every flash must be a 200 ms dot or a 600 ms dash, give or take emulator jitter.
+        symbols = "".join("." if abs(v - 200) <= 90 else "-" if abs(v - 600) <= 120 else "?" for v in lit)
+        check("SOS flashes follow Morse timing", "?" not in symbols and "...---" in symbols,
+              f"{symbols}; lit ms {lit}")
+
+
 def switch_is_on(title):
     if find(title) is None:
         return None
@@ -202,19 +232,11 @@ for mode, status, name in (("SOS", "Sending SOS", "03_sos"), ("Strobe", "Strobin
     top()
     shot(name)
     if has_flash:
-        # The log is a fixed-size ring, so count entries by time stamp, not by growth.
         started = shell("date '+%m-%d %H:%M:%S'").strip()
         tap("Turn light on")
         check(f"{mode} starts", visible(status))
         time.sleep(3)
-        recorded = torch_events()
-        switches = sum(line[:14] >= started for line in recorded)
-        (out / f"timing_{mode}.txt").write_text(
-            f"started {started}\n\n== camera service events\n" + "\n".join(recorded)
-            + "\n\n== logcat\n" + "\n".join(
-                line for line in adb("logcat", "-d", "-v", "threadtime").splitlines()
-                if re.search(r"[Tt]orch|FlashLight|Camera(Service|Provider)", line))[-30000:])
-        check(f"{mode} flashes the torch repeatedly", switches >= 8, f"{switches} switches logged")
+        check_timing(mode, torch_transitions(started))
         shell("input keyevent KEYCODE_HOME")
         left = time.time()
         # Android delivers onStop once the home screen has settled, which takes a while
