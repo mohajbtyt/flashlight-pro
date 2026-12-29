@@ -202,12 +202,13 @@ for mode, status, name in (("SOS", "Sending SOS", "03_sos"), ("Strobe", "Strobin
     top()
     shot(name)
     if has_flash:
-        before = len(torch_events())
+        # The log is a fixed-size ring, so count entries by time stamp, not by growth.
+        started = shell("date '+%m-%d %H:%M:%S'").strip()
         tap("Turn light on")
         check(f"{mode} starts", visible(status))
         time.sleep(3)
-        switches = len(torch_events()) - before
-        check(f"{mode} flashes the torch repeatedly", switches >= 8, f"{switches}+ switches logged")
+        switches = sum(line[:14] >= started for line in torch_events())
+        check(f"{mode} flashes the torch repeatedly", switches >= 8, f"{switches} switches logged")
         shell("input keyevent KEYCODE_HOME")
         left = time.time()
         # Android delivers onStop once the home screen has settled, which takes a while
