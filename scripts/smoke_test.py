@@ -207,7 +207,13 @@ for mode, status, name in (("SOS", "Sending SOS", "03_sos"), ("Strobe", "Strobin
         tap("Turn light on")
         check(f"{mode} starts", visible(status))
         time.sleep(3)
-        switches = sum(line[:14] >= started for line in torch_events())
+        recorded = torch_events()
+        switches = sum(line[:14] >= started for line in recorded)
+        (out / f"timing_{mode}.txt").write_text(
+            f"started {started}\n\n== camera service events\n" + "\n".join(recorded)
+            + "\n\n== logcat\n" + "\n".join(
+                line for line in adb("logcat", "-d", "-v", "threadtime").splitlines()
+                if re.search(r"[Tt]orch|FlashLight|Camera(Service|Provider)", line))[-30000:])
         check(f"{mode} flashes the torch repeatedly", switches >= 8, f"{switches} switches logged")
         shell("input keyevent KEYCODE_HOME")
         left = time.time()
