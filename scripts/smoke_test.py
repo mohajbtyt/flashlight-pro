@@ -171,12 +171,16 @@ if has_flash:
     sliders = [n for n in nodes() if n.get("content-desc") == "Flash brightness"]
     if sliders:
         x1, y1, x2, y2 = map(int, re.findall(r"\d+", sliders[0].get("bounds")))
-        shell(f"input tap {x2 - 4} {(y1 + y2) // 2}")
-        time.sleep(1)
+        # Drag from inside the track to its far end, as a finger would.
+        y = (y1 + y2) // 2
+        shell(f"input swipe {x1 + (x2 - x1) // 4} {y} {x2 - 2} {y} 600")
+        time.sleep(1.5)
         levels = [re.fullmatch(r"(\d+) / (\d+)", n.get("text") or "") for n in nodes()]
         level = next((m for m in levels if m), None)
         check("Brightness slider reaches the maximum level",
-              level and level[1] == level[2], level[0] if level else "no level shown")
+              level and level[1] == level[2],
+              f"{level[0] if level else 'no level shown'}; slider bounds {sliders[0].get('bounds')}")
+        shot("02b_brightness")
         check("Torch stays on while brightness changes", visible("Turn light off"))
     else:
         notes.append("No adjustable brightness on this device")

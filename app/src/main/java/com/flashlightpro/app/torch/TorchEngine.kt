@@ -6,7 +6,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.collectLatest
-import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.update
@@ -70,12 +69,10 @@ class TorchEngine(
     init {
         if (hardware.hasFlash) {
             scope.launch { command.filterNotNull().collectLatest(::execute) }
-            // A new command restarts the settle period, so that a late callback for an
-            // earlier command can never override a newer one.
+            // Only a change reported by the camera service can start a sync, and it is
+            // judged against the command that was current when the report arrived.
             scope.launch {
-                combine(hardwareOn, command) { enabled, active -> enabled to active }
-                    .drop(1)
-                    .collectLatest { (enabled, active) -> syncWithHardware(enabled, active) }
+                hardwareOn.drop(1).collectLatest { syncWithHardware(it, command.value) }
             }
             hardware.observe(
                 object : TorchHardware.Listener {
@@ -211,7 +208,7 @@ class TorchEngine(
     private suspend fun syncWithHardware(enabled: Boolean, observed: Command?) {
         // Callbacks trail our own calls; act only on a state that has settled.
         delay(SETTLE_MILLIS)
-        // The user may have acted during the wait, before the restart reached us.
+        // The user has acted since the report, so it says nothing about the new command.
         if (command.value != observed) return
         if (!enabled && observed is Command.Steady) {
             // Switched off elsewhere, for example from Quick Settings.

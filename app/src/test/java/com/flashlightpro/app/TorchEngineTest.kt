@@ -290,6 +290,22 @@ class TorchEngineTest {
     }
 
     @Test
+    fun aSlowColdStartKeepsTheLightOn() = runTest {
+        val (engine, torch) = engine()
+        // The first confirmation can arrive seconds later while the first frame is drawn.
+        torch.holdCallbacks()
+        engine.turnOn()
+        advanceTimeBy(5_000)
+        assertTrue(engine.state.value.isOn)
+        assertTrue(torch.lit)
+
+        torch.releaseCallbacks()
+        advanceTimeBy(5_000)
+        assertTrue(engine.state.value.isOn)
+        assertTrue(torch.lit)
+    }
+
+    @Test
     fun brightnessChangeAppliesWhileLit() = runTest {
         val (engine, torch) = engine()
         engine.turnOn()
