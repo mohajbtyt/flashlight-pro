@@ -5,6 +5,13 @@
 A small, fast, offline flashlight for Android. No ads, no accounts, no tracking,
 and no permissions.
 
+<p>
+  <img src="docs/screenshots/off.png" width="200" alt="Main screen, light off">
+  <img src="docs/screenshots/on.png" width="200" alt="Main screen, light on">
+  <img src="docs/screenshots/sos.png" width="200" alt="SOS mode">
+  <img src="docs/screenshots/settings.png" width="200" alt="Settings">
+</p>
+
 ## Download
 
 **[Download FlashLightPro-1.0.0.apk](https://github.com/mohajbtyt/flashlight-pro/releases/download/v1.0.0/FlashLightPro-1.0.0.apk)**
@@ -74,8 +81,9 @@ these repository secrets:
 ## Testing
 
 The workflow runs unit tests and lint, then installs the release APK on Android
-emulators (API 24 and 35) and drives it through `scripts/smoke_test.py`. Reports
-and screenshots are pushed to the `ci-reports` branch.
+emulators (API 24 and 35) and drives it through `scripts/smoke_test.py`, which
+also checks SOS and strobe timing against the emulator's camera log. Reports and
+screenshots are pushed to the `ci-reports` branch.
 
 Emulators do not have a physical LED. Real flash output, strobe timing and
 brightness levels need to be checked on a phone.
