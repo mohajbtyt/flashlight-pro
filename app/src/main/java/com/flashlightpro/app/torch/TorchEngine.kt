@@ -73,9 +73,9 @@ class TorchEngine(
             // A new command restarts the settle period, so that a late callback for an
             // earlier command can never override a newer one.
             scope.launch {
-                combine(hardwareOn, command) { enabled, _ -> enabled }
+                combine(hardwareOn, command) { enabled, active -> enabled to active }
                     .drop(1)
-                    .collectLatest(::syncWithHardware)
+                    .collectLatest { (enabled, active) -> syncWithHardware(enabled, active) }
             }
             hardware.observe(
                 object : TorchHardware.Listener {
@@ -208,18 +208,22 @@ class TorchEngine(
         }
     }
 
-    private suspend fun syncWithHardware(enabled: Boolean) {
+    private suspend fun syncWithHardware(enabled: Boolean, observed: Command?) {
         // Callbacks trail our own calls; act only on a state that has settled.
         delay(SETTLE_MILLIS)
-        val current = _state.value
-        val active = command.value
-        if (!enabled && active is Command.Steady) {
+        // The user may have acted during the wait, before the restart reached us.
+        if (command.value != observed) return
+        if (!enabled && observed is Command.Steady) {
             // Switched off elsewhere, for example from Quick Settings.
-            if (command.compareAndSet(active, Command.Off)) _state.update { it.copy(isOn = false) }
-        } else if (enabled && !current.isOn && current.mode == LightMode.TORCH) {
+            if (command.compareAndSet(observed, Command.Off)) _state.update { it.copy(isOn = false) }
+        } else if (enabled && (observed == null || observed == Command.Off)) {
             // Switched on elsewhere: reflect it so the button can turn it off.
-            _state.update { it.copy(isOn = true, error = null) }
-            command.value = Command.Steady(strength)
+            val current = _state.value
+            if (!current.isOn && current.mode == LightMode.TORCH &&
+                command.compareAndSet(observed, Command.Steady(strength))
+            ) {
+                _state.update { it.copy(isOn = true, error = null) }
+            }
         }
     }
 
